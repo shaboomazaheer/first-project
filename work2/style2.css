@@ -1,0 +1,225 @@
+.main {
+    margin: 5px;
+}
+
+.nav-1 {
+    background-color: rgb(13, 13, 93);
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+    /* padding: 5px; */
+    align-items: center;
+    padding-left: 20px;
+    padding-right: 20px;
+    color: white;
+}
+
+.nav1-sec1 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nav-2 {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    /* padding: 5px; */
+    align-items: center;
+    padding-left: 25px;
+    padding-right: 25px;
+}
+
+.nav2-sec2 {
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+    color: gray;
+}
+
+.home {
+    color: rgb(13, 13, 93);
+}
+
+/* .nav2-sec1{
+    display: flex;
+    justify-content: flex-start;
+} */
+.contact-btn {
+    width: 180px;
+    height: 50px;
+    background-color: rgb(93, 173, 173);
+    border: none;
+    border-radius: 25px;
+    color: white;
+    font-weight: bold;
+}
+
+.section1 {
+    height: 650px;
+    background-image: url(https://media.istockphoto.com/id/611077456/photo/positivity-inspires-productivity.jpg?s=612x612&w=0&k=20&c=4v20YX2siOTJCXFlDoBa9KMHusX12UzJFH1H6m7qnUU=);
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: white;
+    font-size: 30px;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 30px;
+}
+
+.section2 {
+    display: flex;
+    gap: 15px;
+    font-size: 40px;
+    height: 300px;
+    align-items: center;
+    color: rgb(14, 13, 13);
+    padding-left: 200px;
+    padding-right: 200px;
+}
+
+.section2 hr {
+    width: 150px;
+    border: none;
+    border-top: 2px solid black;
+}
+
+.section3 {
+    height: 400px;
+    display: flex;
+    margin-bottom: 50px;
+}
+
+.sec3-1 {
+    width: 50%;
+    background-image: url(https://media.istockphoto.com/id/1390242644/photo/smiling-people-in-the-meeting-room-using-a-laptop-searching-s.jpg?s=612x612&w=0&k=20&c=DtQoaRXByFbFNUXk1ZNIeWuQhTzKjsyC-1PeyenkfcE=);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.sec3-2 {
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: baseline;
+    padding: 10px;
+    padding-left: 100px;
+    justify-content: center;
+}
+
+.sec3-2 h3 {
+    font-size: 40px;
+    letter-spacing: 4px;
+    font-weight: lighter;
+    color: rgb(13, 13, 93);
+}
+
+.sec3-2 p {
+    word-spacing: 2px;
+    font-weight: lighter;
+    margin-bottom: 50px;
+}
+
+.section4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    height: 500px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+.sec4-1 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    word-spacing: 4px;
+    padding-left: 20px;
+}
+
+.sec4-1 h3 {
+    color: rgb(13, 13, 93);
+    font-size: 36px;
+    font-family: serif;
+    letter-spacing: 2px;
+    line-height: 37px;
+    font-weight: 300;
+}
+
+.sec4-1 p {
+    font-family: poppins;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 36px;
+    /* padding-left: 10px; */
+    width: 250px;
+}
+
+.sec4-2 {
+    background-image: url(https://img.freepik.com/premium-photo/two-business-men-shaking-hands-while-team-smiling-office_252847-6243.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.transparent-div {
+    height: 250px;
+    background-color: rgb(43, 43, 107);
+}
+
+
+.sec4-3 {
+    background-image: url(https://media.istockphoto.com/id/1018188310/photo/two-women-analyzing-documents-at-office.jpg?s=612x612&w=0&k=20&c=HzF5z66E-QkBavNuVKUbtmoHe5PwRLTV83N3_sEpYl8=);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.section5 {
+    display: flex;
+    height: 400px;
+}
+
+.sec5-1 {
+    width: 40%;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4NeDuHaFZUJ4WbUJPkAsHqxuVxMCV-4wbew&s);
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 30px;
+}
+
+.sec5-1 p {
+    color: white;
+    text-align: left;
+    font-family: poppins;
+    font-weight: 400px;
+    font-size: 16px;
+    line-height: 30px;
+    letter-spacing: 2px;
+    width: 400px;
+}
+
+.sec5-2 {
+    background-image: url(https://img.freepik.com/premium-photo/group-business-people-standing-togetherthe-concept-teamwork_252847-12287.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 60%;
+}
+
+.section6 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 400px;
+}
